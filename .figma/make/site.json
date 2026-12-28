@@ -1,0 +1,10 @@
+{
+  "description": "Showcases a sophisticated nail salon’s services and designs, helping clients explore treatments, find inspiration, and book appointments.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
